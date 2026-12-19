@@ -1,9 +1,9 @@
-<h1 align="center">Superstore Sales Data Dashboard</h1>
+
 
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B365D,50:2F4F6F,100:217346&height=110&section=header&animation=fadeIn" width="100%" alt="Animated Wave Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B365D,50:2F4F6F,100:217346&height=110&section=header&animation=fadeIn" width="100%" alt="Animated Wave Header" /> <h1 align="center">Superstore Sales Data Dashboard</h1>
 
 <!-- Animated Typing Subtitle -->
 <a href="#-project-overview">
